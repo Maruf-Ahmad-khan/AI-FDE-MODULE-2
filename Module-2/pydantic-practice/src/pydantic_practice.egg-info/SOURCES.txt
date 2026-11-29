@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/pydantic_practice/__init__.py
+src/pydantic_practice/main.py
+src/pydantic_practice/models.py
+src/pydantic_practice.egg-info/PKG-INFO
+src/pydantic_practice.egg-info/SOURCES.txt
+src/pydantic_practice.egg-info/dependency_links.txt
+src/pydantic_practice.egg-info/requires.txt
+src/pydantic_practice.egg-info/top_level.txt
+tests/test_orders.py

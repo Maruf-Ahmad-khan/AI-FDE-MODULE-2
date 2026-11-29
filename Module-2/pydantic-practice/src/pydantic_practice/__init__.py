@@ -1,0 +1,1 @@
+"""Pydantic practice package."""

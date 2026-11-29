@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: pydantic-practice
+Version: 0.1.0
+Summary: Pydantic data validation practice project
+Requires-Python: >=3.10
+Requires-Dist: pydantic<3,>=2
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
